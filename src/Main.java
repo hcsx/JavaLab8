@@ -29,16 +29,16 @@ public class Main {
         Matrix matAT = matA.transpose();
         matAT.print();
 
-        // Spiral Print
+        //Spiral Print
         System.out.println("\nSpiral Print of Matrix A:");
         matA.printSpiral();
 
-        // Create Matrix B for multiplication (must be 4x2 to multiply with 3x4)
+        //Create Matrix B for multiplication (must be 4x2 to multiply with 3x4)
         System.out.println("\nMatrix B (4x2):");
         Matrix matB = new Matrix(4, 2);
         matB.print();
 
-        // Multiply A * B
+        //Multiply A * B
         System.out.println("\nResult of A * B:");
         Matrix matC = matA.multiply(matB);
         if (matC != null) {
